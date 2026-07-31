@@ -45,4 +45,4 @@ const normalizeMongoose = schema => {
 	schema.options.toJSON = {...toJSON, ...json};
 };
 
-export default normalizeMongoose;
+module.exports = normalizeMongoose;
